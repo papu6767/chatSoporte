@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <title>LA PAPU IA</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+  <!-- BOTÓN MENÚ -->
+
+  <div class="menu-btn" id="menuBtn">
+    ☰
+  </div>
+
+  <!-- MENÚ LATERAL -->
+
+  <div class="sidebar" id="sidebar">
+
+    <h2>MENÚ</h2>
+
+    <button onclick="mostrarSeccion('chat')">
+      Chat
+    </button>
+
+    <button onclick="mostrarSeccion('carrera')">
+      Carrera
+    </button>
+
+    <button onclick="mostrarSeccion('proyecto')">
+      S.T.D
+    </button>
+
+  </div>
+
+  <!-- CONTENIDO -->
+
+  <div class="main-container">
+
+    <!-- CHATBOT -->
+
+    <div id="chat" class="section">
+
+      <div class="container">
+
+        <div class="header">
+
+          <h1>PAPUTECH AI :v</h1>
+
+          <p>
+            Asistente inteligente de soporte técnico
+          </p>
+
+        </div>
+
+        <div class="chat-box" id="chatBox">
+
+          <div class="message bot">
+            Hola papu, soy PAPUTECH AI, aqui te solucionamos todos los problemas de tu equipo.
+            ¿Qué problema técnico tienes?
+          </div>
+
+        </div>
+
+        <div class="input-area">
+
+          <input
+            type="text"
+            id="userInput"
+            placeholder="Describe tu problema..."
+          >
+
+          <button id="sendBtn">
+            Enviar
+          </button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- CARRERA -->
+
+    <div id="carrera"
+    
+    <div id="carrera" class="section hidden">
+
+  <div class="info-card">
+
+    <h1>Información de la Carrera Soporte y Mantenimiento de Equipo de Computo.</h1>
+
+    <p>
+      Selecciona un área para conocer más.
+    </p>
+
+    <div class="cards">
+
+      <div class="mini-card"
+           onclick="mostrarCarrera('Soporte Técnico a Distancia')">
+
+        Soporte Técnico a Distancia
+
+      </div>
+
+      <div class="mini-card"
+           onclick="mostrarCarrera('Soporte Técnico Presencial')">
+
+        Soporte Técnico Presencial
+
+      </div>
+
+      <div class="mini-card"
+           onclick="mostrarCarrera('Hardware')">
+
+       Hardware
+
+      </div>
+
+      <div class="mini-card"
+           onclick="mostrarCarrera('Software')">
+
+        Software
+
+      </div>
+
+      <div class="mini-card"
+           onclick="mostrarCarrera('Mantenimiento correctivo y preventivo')">
+
+        Mantenimiento correctivo y preventivo
+
+      </div>
+
+      <div class="mini-card"
+           onclick="mostrarCarrera('Atención al cliente en Soporte Técnico')">
+
+        Atención al cliente en Soporte Técnico 
+
+      </div>
+
+    </div>
+
+    <div class="info-box"
+         id="infoCarrera">
+
+      Presiona una opción para ver información.
+
+    </div>
+
+  </div>
+
+</div>
+    <!-- S.T.D -->
+
+   <div id="proyecto" class="section hidden">
+
+  <div class="info-card">
+
+    <h1>
+       Formas de Brindar Soporte Técnico a Distancia
+    </h1>
+
+    <p>
+      Selecciona una opción para ver información.
+    </p>
+
+    <div class="cards">
+
+      <div class="mini-card"
+           onclick="mostrarInfo('telefono')">
+
+        Soporte Telefónico
+
+      </div>
+
+      <div class="mini-card"
+           onclick="mostrarInfo('chat')">
+
+        Chat en Línea
+
+      </div>
+
+      <div class="mini-card"
+           onclick="mostrarInfo('remoto')">
+
+        Acceso Remoto
+
+      </div>
+
+      <div class="mini-card"
+           onclick="mostrarInfo('correo')">
+
+        Correo Electrónico
+
+      </div>
+
+      <div class="mini-card"
+           onclick="mostrarInfo('videollamada')">
+
+        Videollamada
+
+      </div>
+
+      <div class="mini-card"
+           onclick="mostrarInfo('tickets')">
+
+        Sistema de Tickets
+
+      </div>
+
+    </div>
+
+    <div class="info-box"
+         id="infoBox">
+
+      Presiona una opción para ver la información.
+
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+
+</html>
